@@ -1,0 +1,15 @@
+{
+  "name": "azzurro-hotel-manager",
+  "version": "1.0.0",
+  "description": "Autonomous hotel operations manager with live dashboard, hybrid rule+AI NLP, and rate-limited API client",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "sim": "node test/runSimulation.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
